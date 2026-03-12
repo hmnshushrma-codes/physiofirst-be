@@ -1,0 +1,23 @@
+name = "physiofirst-api"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# D1 SQLite Database
+[[d1_databases]]
+binding = "DB"
+database_name = "physiofirst-db"
+database_id = "" # Fill after running: wrangler d1 create physiofirst-db
+
+[vars]
+DOCTOR_EMAIL = "doctor@physiofirst.com"
+DOCTOR_NAME = "Dr. PhysioFirst"
+CLINIC_NAME = "PhysioFirst"
+FRONTEND_URL = "https://physiofirst-fe.vercel.app"
+RESEND_FROM_EMAIL = "onboarding@resend.dev"
+
+# Slot configuration
+SLOT_START_HOUR = "9"   # 9 AM
+SLOT_END_HOUR = "18"    # 6 PM (last slot at 5 PM)
+SLOT_DURATION = "60"    # 60 minutes per slot
+LUNCH_START = "13"      # 1 PM lunch break
+LUNCH_END = "14"        # 2 PM
